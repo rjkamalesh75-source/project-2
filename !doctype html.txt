@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<title>project 2</title>
+</head>
+<style>
+.container{
+     background-color: beige;
+}
+</style>
+<body class="container">
+
+<h1 style ="background:blue;text-align:center;color: yellowgreen;">Gangaikonda cholapuram</h1>
+<figure>
+    <center>
+<img
+src= "img 2.jpeg"                        
+alt="gangaikonda cholapuram"
+title="gangaikonda cholapuram"
+style="width:800px;"></center>
+<figcaption style="text-align: center";> 11th-century UNESCO World Heritage site and former Chola capital established by Rajendra Chola I around 1025 AD.</figcaption>
+</figure>
+<br>
+<p style="font-size:30px;"><b>Gangaikonda Cholapuram</b>, <mark>located in Tamil Nadu's Ariyalur district</mark>, is <i>a 11th-century UNESCO World Heritage site and former Chola capital established by Rajendra Chola I around 1025 AD</i>. It is renowned for the magnificent Brihadisvara Temple, built to commemorate <a>his victory over the Pala Dynasty and Ganga campaign</a>.The temple is a masterpiece of Dravidian architecture, featuring a 55-meter high, slightly curved vimana (tower), detailed sculptures, and a large Nandi<br><br>.Historical Significance: Founded by<u>Rajendra Chola</u> I to rival the original capital, <strong>Thanjavur</strong>, <q>it served as the Chola capital for roughly 250 years</q>. The name commemorates the king's victory in Northern India, bringing Ganges water to his capital.
+The Temple (Gangaikondacholeeswaram): Completed in 1035 AD, this temple is part of the "Great Living Chola Temples". It houses a 13-foot tall lingam, one of the largest in South India. </p>
+</body>
+</html>
+
